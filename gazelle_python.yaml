@@ -6,29 +6,63 @@
 ---
 manifest:
   modules_mapping:
+    aiofiles: aiofiles
     annotated_types: annotated_types
+    anyio: anyio
+    bs4: beautifulsoup4
+    certifi: certifi
     colorama: colorama
     copier: copier
+    dateutil: python_dateutil
     dunamai: dunamai
+    edgar: edgartools
+    filelock: filelock
     funcy: funcy
+    h11: h11
+    httpcore: httpcore
+    httpx: httpx
+    httpxthrottlecache: httpxthrottlecache
+    humanize: humanize
+    idna: idna
     iniconfig: iniconfig
     jinja2: jinja2
     jinja2_ansible_filters: jinja2_ansible_filters
+    lxml: lxml
+    markdown_it: markdown_it_py
     markupsafe: markupsafe
+    mdurl: mdurl
+    nest_asyncio: nest_asyncio
+    numpy: numpy
+    orjson: orjson
     packaging: packaging
+    pandas: pandas
     pathspec: pathspec
     platformdirs: platformdirs
     pluggy: pluggy
     plumbum: plumbum
     prompt_toolkit: prompt_toolkit
     py: pytest
+    pyarrow: pyarrow
     pydantic: pydantic
     pydantic_core: pydantic_core
     pygments: pygments
+    pyrate_limiter: pyrate_limiter
     pytest: pytest
     questionary: questionary
+    rank_bm25: rank_bm25
+    rapidfuzz: rapidfuzz
+    rich: rich
+    six: six
+    soupsieve: soupsieve
+    stamina: stamina
+    tabulate: tabulate
+    tenacity: tenacity
+    textdistance: textdistance
+    tqdm: tqdm
+    truststore: truststore
     typing_extensions: typing_extensions
     typing_inspection: typing_inspection
+    unidecode: Unidecode
     wcwidth: wcwidth
     yaml: pyyaml
   pip_repository:
